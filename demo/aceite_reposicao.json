@@ -1,0 +1,26 @@
+{
+  "dias": 727,
+  "unidades": 5,
+  "estoque_medio_base": 59680.31,
+  "estoque_medio_planejado": 47842.96,
+  "reducao_pct": 19.83,
+  "pedidos_simulados": 270,
+  "antecipacoes": 226,
+  "recebidos": 269,
+  "rupturas_simuladas": 0,
+  "prazo_dias": 2,
+  "ponto_nominal_litros": {
+    "UN-01": 3000,
+    "UN-02": 3000,
+    "UN-03": 3000,
+    "UN-04": 3000,
+    "UN-05": 4000
+  },
+  "lotes_pretendidos_litros": {
+    "UN-01": 10000,
+    "UN-02": 10000,
+    "UN-03": 15000,
+    "UN-04": 20000,
+    "UN-05": 20000
+  }
+}

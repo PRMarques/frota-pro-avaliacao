@@ -1,0 +1,19 @@
+{
+  "equipamentos": 50,
+  "abertura": 70000,
+  "compras": 3982375,
+  "consumo": 3971987,
+  "saldo": 80388,
+  "custo": "24092858.15",
+  "registros": {
+    "equipamentos": 50,
+    "patrimonio": 1,
+    "movimentos": 30892,
+    "operacao": 36350,
+    "producao": 3635,
+    "estoque": 7270,
+    "peps_lotes": 30863,
+    "alocacoes": 5,
+    "mobilizacoes": 4
+  }
+}

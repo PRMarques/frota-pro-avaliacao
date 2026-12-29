@@ -1,0 +1,63 @@
+{
+  "central": "frota-pro-central",
+  "abas": [
+    "Executivo",
+    "Combustível",
+    "Eficiência",
+    "Estoque",
+    "Disponibilidade",
+    "Mobilização"
+  ],
+  "painel_ids": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+  ],
+  "graficos": 68,
+  "filtros": [
+    "Período",
+    "Unidade",
+    "Modelo",
+    "Equipamento"
+  ],
+  "painel_individual": [
+    {
+      "titulo": "Frota Pro | 01 - Executivo",
+      "slug": "frota-pro-executivo",
+      "graficos": 12
+    },
+    {
+      "titulo": "Frota Pro | 02 - Combustivel",
+      "slug": "frota-pro-combustivel",
+      "graficos": 10
+    },
+    {
+      "titulo": "Frota Pro | 03 - Eficiencia",
+      "slug": "frota-pro-eficiencia",
+      "graficos": 10
+    },
+    {
+      "titulo": "Frota Pro | 04 - Estoque",
+      "slug": "frota-pro-estoque",
+      "graficos": 12
+    },
+    {
+      "titulo": "Frota Pro | 05 - Disponibilidade",
+      "slug": "frota-pro-disponibilidade",
+      "graficos": 12
+    },
+    {
+      "titulo": "Frota Pro | 06 - Mobilizacao",
+      "slug": "frota-pro-mobilizacao",
+      "graficos": 12
+    }
+  ],
+  "escopo_periodo_unidade": {
+    "Período": 36,
+    "Unidade": 42
+  }
+}
