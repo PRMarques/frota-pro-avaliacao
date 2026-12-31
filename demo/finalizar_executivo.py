@@ -2,7 +2,7 @@
 """Frota Pró | Ajuste exclusivo do painel executivo demonstrativo.
 
 Executar dentro de frota_pro_demo_bi, nunca no Superset operacional.
-Não acessa CTASmart, arquivos reais ou tabelas do PostgreSQL.
+Não consulta APIs externas, arquivos operacionais ou tabelas do PostgreSQL.
 As métricas são expressões de leitura, registradas no metadado do Superset.
 O SQL do DW e os dados já validados permanecem intactos.
 """

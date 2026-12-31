@@ -1,5 +1,5 @@
-# Frota Pró | ExploData
-**Demonstração técnica de inteligência operacional — dados 100% sintéticos.**
+# Frota Pró – Inteligência Operacional
+**ExploData | Monitoramento de frota e diesel com dados 100% sintéticos.**
 
 ## Problema de negócio
 Acompanhar produção, diesel, eficiência por equipamento, estoque e mobilização,
@@ -8,8 +8,9 @@ Período: 01/01/2025 a 28/12/2026. 50 equipamentos, 36.350 jornadas e 30.892
 movimentações. Não representa operação, desempenho ou resultado financeiro de cliente.
 
 ## Arquitetura
-O projeto operacional privado integra a Sync API CTASmart por Python;
-persiste Bronze em JSON, Silver normalizado e Gold no PostgreSQL. A demo
+Na operação, um conector em Python coleta dados de abastecimento via API.
+A camada Bronze armazena JSON, a Silver normaliza os registros e a Gold
+consolida os dados no PostgreSQL. A demo
 usa dados fictícios, sem credenciais ou acesso à API. Gold contém os CSVs
 de origem demonstrativa; DW usa dimensões e fatos tipados; analytics fornece
 views para os dashboards no Apache Superset. Docker isola os ambientes.
@@ -29,8 +30,7 @@ views para os dashboards no Apache Superset. Docker isola os ambientes.
 - Mobilização: combustível da prancha separado da operação do equipamento;
   quatro deslocamentos, 960 km, 645 L; CAT D6 alocado em cinco unidades.
 - Razões de somas: os indicadores ponderam litros, toneladas ou horas.
-- Divergências reais de estoque anteriores a 2025 não foram corrigidas ou usadas
-  no custo demonstrativo. A operação CTASmart é preservada.
+- A apuração de custos começa no saldo de abertura simulado em 01/01/2025.
 
 ## Painéis
 1. Executivo; 2. Combustível; 3. Eficiência; 4. Estoque;
@@ -64,8 +64,7 @@ credenciais e não depende do banco. Os dashboards SQL permanecem na demo local.
 
 ## Limitações e próximos passos
 - Dados e referências de consumo simulados, não parâmetros homologados de OEM.
-- Histórico de movimentação desta versão segue o cenário sintético atual,
-  não a reconstrução de alocações históricas da CTASmart.
+- O histórico de movimentações e alocações foi gerado para este cenário fictício.
 - Não há módulo de entrada de produção ou dimensionador de frota integrado ao
   banco nesta entrega; são evoluções previstas.
 - O export e o inventário são verificados, mas uma restauração completa em

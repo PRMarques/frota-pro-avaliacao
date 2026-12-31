@@ -3,7 +3,7 @@
 
 L/h e km/L são separados por unidade de medição. Os indicadores são calculados
 sobre somas, e o custo excedente é uma estimativa frente à referência simulada.
-Nenhuma tabela operacional, dado do CTASmart ou outro dashboard é alterado.
+Preserva as tabelas operacionais, os dados de origem e os demais painéis.
 """
 from copy import deepcopy
 from datetime import datetime, timezone

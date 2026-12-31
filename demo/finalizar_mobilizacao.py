@@ -3,7 +3,7 @@
 
 Combina viagens (diesel do cavalo mecânico) e trabalho do equipamento transferido
 em uma view analítica de grãos identificados. Não modifica fatos, abastecimentos,
-PEPS, CTASmart, nem os cinco painéis anteriores. Não gera novos dados.
+PEPS, integração de abastecimento ou os cinco painéis anteriores. Não gera novos dados.
 Execução: python demo/finalizar_mobilizacao.py
 Teste local: python demo/finalizar_mobilizacao.py --test --dados demo/dados
 """
