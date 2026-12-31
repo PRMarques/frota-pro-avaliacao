@@ -1,5 +1,5 @@
 # Frota Pro | demo/carregar_postgres.py | Demonstração isolada com dados sintéticos.
-"""Carga exclusiva em banco demo. Nunca usa configuração CTASmart."""
+"""Carga exclusiva em banco demo. Usa apenas a configuração da demonstração."""
 # A conexão usa senha de ambiente e porta exclusiva da demonstração.
 import csv, os
 from pathlib import Path

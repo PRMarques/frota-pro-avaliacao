@@ -3,7 +3,7 @@
 
 Ajusta somente metadados de gráficos, filtros e dashboard.
 Reutiliza estilos e parâmetros do Executivo já aprovados no navegador.
-Não altera o painel Executivo, o Data Warehouse ou o CTASmart.
+Não altera o painel Executivo, o Data Warehouse ou a integração de abastecimento.
 """
 from copy import deepcopy
 from datetime import datetime, timezone

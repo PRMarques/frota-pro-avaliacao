@@ -3,7 +3,7 @@
 
 A folha de estilo (CSS) do Executivo, já aprovada no navegador, é a fonte.
 O script modifica somente Dashboard.css no metadado do Superset demonstrativo.
-Não muda consultas, dados, filtros, gráficos, usuários ou configurações CTASmart.
+Não muda consultas, dados, filtros, gráficos, usuários ou configurações da integração de abastecimento.
 """
 from datetime import datetime, timezone
 from pathlib import Path

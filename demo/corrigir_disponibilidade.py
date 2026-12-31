@@ -1,7 +1,7 @@
 # -*- coding: utf-8 -*-
 """Frota Pró — cenário DEMONSTRATIVO de evolução da manutenção.
 
-Preserva os CSVs, o Gold, o DW original, a API CTASmart e os demais painéis.
+Preserva os CSVs, o Gold, o DW original, a integração operacional e os demais painéis.
 Acrescenta somente uma fato de jornada gerencial, uma view e o dataset do painel 05.
 A intervenção simulada começa em janeiro/2026; não é evidência de ganho real.
 

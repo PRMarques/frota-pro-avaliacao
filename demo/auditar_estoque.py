@@ -3,7 +3,7 @@ Frota Pro - Auditoria independente de estoque.
 
 Reconstrói os saldos a partir das movimentações,
 validando a capacidade física após cada evento.
-Não acessa o CTASmart nem o banco operacional.
+Não consulta APIs externas nem o banco operacional.
 """
 
 import csv
